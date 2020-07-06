@@ -1,8 +1,5 @@
 ## Background
-[[COVID-19]]
-
-[[Open Science]]
-
+[[COVID-19 & Open Science]]
 ## Open Access
 [[Preprint Servers]]
 
