@@ -1,3 +1,5 @@
+#### Short description
+
 An obvious example of open access is the preprint server. To date, there have been more than 7000 COVID-19 focussed articles submitted to these servers. While this is a valuable resource, the articles are preliminary reports and are yet to be peer-reviewed: the main purpose of preprints is to allow researchers to quickly disseminate their results before official publication. It is noted that this surge in COVID-related studies has led to preprint servers like bioRxiv to implement stricter quality control of submitted articles, resulting in purely computational-based papers no longer being accepted.
 
 #### Links and references
