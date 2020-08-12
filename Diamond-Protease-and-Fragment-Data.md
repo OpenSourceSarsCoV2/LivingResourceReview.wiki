@@ -6,6 +6,6 @@ The Diamond Light Source is a synchrotron facility located in the UK that is uti
 
 Main Protease Structure and XChem Fragment Screen: https://www.diamond.ac.uk/covid-19/for-scientists/Main-protease-structure-and-XChem.html
 
-SARS-CoV-2 Main Protease with Unliganded Active Site. wwPDB 2020. https://www.wwpdb.org/pdb?id=pdb_00006y84
+SARS-CoV-2 Main Protease with Unliganded Active Site: https://www.wwpdb.org/pdb?id=pdb_00006y84
 
 Resnick E, Bradley A, Gan J, et al.: Rapid Covalent-Probe Discovery by Electrophile-Fragment Screening. J. Am. Chem. Soc. 2019; 141(22): 8951-8968. http://doi.org/10.1021/jacs.9b02822
